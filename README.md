@@ -215,6 +215,7 @@ with publically available slides and/or homeworks (problems).
 
 ## Related Lists
 
+- [Awesome Embodied AI](https://github.com/fendouai/awesome-embodied-ai)
 - [Awesome Collision Detection](https://github.com/jslee02/awesome-collision-detection)
 - [awesome-ecs](https://github.com/jslee02/awesome-entity-component-system)
 - [awesome-gpgpu](https://github.com/jslee02/awesome-gpgpu)
